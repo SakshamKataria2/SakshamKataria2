@@ -2,7 +2,7 @@
 
 **Cybersecurity | Web Application & Network VA-PT | IT Audit → Offensive Security | Python Automation**
 
-I'm transitioning from technology auditing into hands-on **Vulnerability Assessment & Penetration Testing (VA-PT)**, focusing on systematic testing, reproducible evidence, and practical remediation.
+I'm transitioning into hands-on **Vulnerability Assessment & Penetration Testing (VA-PT)**, focusing on systematic testing, reproducible evidence, and practical remediation.
 
 ---
 
